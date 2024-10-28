@@ -97,4 +97,4 @@
 - הגדלת הנתונים
 ### 28.10.24
 - פגישה עם מנחה אקדמי
-- שכלול הרשת - הוספת position encoding וtransformer
+- transformer-ו position encoding שכלול הרשת - הוספת
